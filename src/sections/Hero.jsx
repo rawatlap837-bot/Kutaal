@@ -13,17 +13,19 @@ const Hero = ({ onBook }) => {
           <span className="mb-6 inline-block rounded-full border border-purple/15 bg-white/90 px-4 py-2 text-[11px] font-extrabold uppercase tracking-[0.1em] text-purple shadow-sm sm:text-xs">
             Weight Loss • Weight Gain • Fitness Coaching
           </span>
-          <h1 className="text-balance text-4xl font-extrabold leading-[1.04] tracking-tight sm:text-5xl lg:text-7xl">
-            Ready to Transform <span className="grad-text">Your Lifestyle?</span>
+          <h1 className="text-balance text-4xl font-extrabold leading-[1.15] tracking-tight sm:text-5xl lg:text-6xl">
+            <span className="grad-text">स्वस्थ जीवन की शुरुआत,</span> सही मार्गदर्शन के साथ।
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-base leading-8 text-ink/70 sm:text-lg">
             क्या आप वेट लॉस, वेट गेन या अपनी फिटनेस को बेहतर बनाना चाहते हैं? सही मार्गदर्शन के साथ अपनी हेल्दी लाइफस्टाइल की शुरुआत करें।
           </p>
           <div className="mx-auto mt-8 flex w-full max-w-xl flex-col justify-center gap-3 sm:flex-row">
-            <button onClick={onBook} className="btn-primary">BOOK YOUR 1:1 CALL</button>
+            <button type="button" onClick={onBook} className="btn-primary">{PAYMENT.ctaLabel}</button>
             <a href="#services" className="btn-soft">EXPLORE OUR SERVICES</a>
           </div>
-          <p className="mt-4 text-sm font-semibold text-ink/60">सिर्फ ₹{PAYMENT.price} में 1:1 वीडियो कंसल्टेशन</p>
+          <p className="mt-4 text-sm font-semibold text-ink/70">
+            Special Offer: ₹{PAYMENT.price} <span className="text-ink/45 line-through">₹{PAYMENT.regularPrice}</span> (Regular Price ₹{PAYMENT.regularPrice}, subject to coach confirmation) • {PAYMENT.duration} • {PAYMENT.platform}
+          </p>
         </div>
         {MEDIA.coachPhoto && <div className="animate-float">
           <img src={MEDIA.coachPhoto} alt="Coach Kutaal" className="mx-auto aspect-[4/5] w-full max-w-sm rounded-[2rem] object-cover shadow-2xl shadow-purple/25" />

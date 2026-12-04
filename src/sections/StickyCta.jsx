@@ -5,7 +5,7 @@ const StickyCta = ({ onBook }) => {
   return (
     <>
     <div className="fixed inset-x-0 bottom-0 z-40 border-t border-mist bg-white/95 p-3 backdrop-blur md:hidden">
-      <button onClick={onBook} className="btn-primary w-full">PAY ₹{PAYMENT.price} &amp; BOOK YOUR CALL</button>
+      <button type="button" onClick={onBook} className="btn-primary w-full">{PAYMENT.ctaLabel}</button>
     </div>
     </>
   );

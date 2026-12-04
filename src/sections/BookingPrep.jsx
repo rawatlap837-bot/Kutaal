@@ -1,5 +1,6 @@
 import { ClipboardCheck, MessageCircle, Target } from "lucide-react";
 import Heading from "../components/Heading.jsx";
+import { PAYMENT } from "../data/index.js";
 
 const prompts = [
   {
@@ -40,7 +41,7 @@ const BookingPrep = ({ onBook }) => (
         ))}
       </div>
       <div className="mt-8 text-center">
-        <button type="button" onClick={onBook} className="btn-primary">Book your 1:1 call</button>
+        <button type="button" onClick={onBook} className="btn-primary">{PAYMENT.ctaLabel}</button>
       </div>
     </div>
   </section>

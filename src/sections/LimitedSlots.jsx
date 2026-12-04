@@ -8,7 +8,7 @@ const LimitedSlots = () => {
       <Icons.Hourglass className="mx-auto mb-3 h-10 w-10 text-purple" />
       <h2 className="text-3xl font-extrabold sm:text-4xl">Personalized Attention. <span className="grad-text">Limited Daily Slots.</span></h2>
       <p className="mt-4 text-ink/70">हम हर दिन सीमित लोगों को ही पर्सनल गाइडेंस देते हैं ताकि हर क्लाइंट को बेहतर ध्यान दे सकें।</p>
-      <p className="mt-2 text-sm font-semibold text-ink/50">रोज़ 1–2 पर्सनल कोचिंग स्लॉट, उपलब्धता के अनुसार।</p>
+      <p className="mt-2 text-sm font-semibold text-ink/60">Maximum 10 consultations per day, subject to availability.</p>
     </section>
     </>
   );
