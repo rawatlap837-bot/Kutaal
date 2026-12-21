@@ -23,6 +23,19 @@ const Hero = ({ onBook }) => {
             <button type="button" onClick={onBook} className="btn-primary">{PAYMENT.ctaLabel}</button>
             <a href="#services" className="btn-soft">EXPLORE OUR SERVICES</a>
           </div>
+          <div className="relative mx-auto mt-5 aspect-video w-full max-w-xl overflow-hidden rounded-2xl shadow-lg shadow-purple/10">
+            <iframe
+              className="absolute inset-0 h-full w-full"
+              src="https://www.youtube-nocookie.com/embed/gDbLtfRku_s?playsinline=1"
+              title="Kutaal fitness coaching video"
+              width="560"
+              height="315"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerPolicy="strict-origin-when-cross-origin"
+              allowFullScreen
+            />
+          </div>
           <p className="mt-4 text-sm font-semibold text-ink/70">
             Special Offer: ₹{PAYMENT.price} <span className="text-ink/45 line-through">₹{PAYMENT.regularPrice}</span> (Regular Price ₹{PAYMENT.regularPrice}, subject to coach confirmation) • {PAYMENT.duration} • {PAYMENT.platform}
           </p>
